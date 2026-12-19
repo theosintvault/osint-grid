@@ -1,4 +1,4 @@
-# Pull Request — The OSINT Grid
+# Pull Request: The OSINT Grid
 
 ## Summary
 Describe the purpose of this pull request.
