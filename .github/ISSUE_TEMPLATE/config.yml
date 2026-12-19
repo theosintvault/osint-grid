@@ -1,5 +1,8 @@
-name: Config
-about: Prevent blank issue creation and point users to supported templates
-files:
-  - bug_report.md
-  - feature_request.md
+blank_issues_enabled: false
+contact_links:
+  - name: OSINT Grid Documentation
+    url: https://theosintvault.io/osint-grid
+    about: Read the official documentation for The OSINT Grid.
+  - name: General Support
+    url: https://github.com/theosintvault/osint-grid/issues
+    about: For general questions or discussions.
