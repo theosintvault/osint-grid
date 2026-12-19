@@ -20,7 +20,6 @@ jobs:
         run: |
           prettier --write "**/*.json"
           prettier --write "**/*.yml"
-          prettier --write "**/*.yaml"
           prettier --write "**/*.md"
 
       - name: Commit formatted files
@@ -28,4 +27,4 @@ jobs:
           git config --global user.name "github-actions"
           git config --global user.email "actions@github.com"
           git add .
-          git diff --cached --quiet || git commit -m "Auto-format files"
+          git diff --cached --quiet || git commit -m "style: format repository files"
