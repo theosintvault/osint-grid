@@ -1,57 +1,43 @@
 # The OSINT Grid
 
-A practical directory of public-records sources for investigations, research, due diligence, compliance, and journalism.
+The OSINT Grid is a directory of public-records sources for research, investigations, due diligence, compliance, and journalism.
 
-The OSINT Grid brings public-records links into one organized catalog so researchers can spend less time hunting for sources and more time evaluating the information they find.
+The catalog contains 3,694 entries: 63 federal sources and 3,631 sources across 51 state and district records. The total is calculated from the arrays in `data/sources.json`.
 
-## What is included
+## Catalog structure
 
-- Corporate and business registries
-- Property and land records
-- Court and case lookup systems
-- Licensing and permit databases
-- Government directories
-- Public databases
-- International records
+The top-level JSON object contains exactly two properties:
+
+- `federal`: an array of source objects.
+- `states`: an object keyed by state name. Each value contains `abbrev` and `sources`.
+
+Each source object contains exactly `name` and `url`. The structure is defined in `data/sources.schema.json`.
 
 ## Repository contents
 
-- `data/` contains the source catalog and JSON schema
-- `docs/` contains project documentation
-- `llms.txt` provides a concise machine-readable project summary
-- `llms-full.txt` provides extended project context
-- `TOOLKIT.md` documents the connection to The OSINT Vault Toolkit
-- `CONTRIBUTING.md` explains how to submit improvements
-- `SECURITY.md` explains how to report security concerns
+- `data/sources.json`: source catalog
+- `data/sources.schema.json`: catalog schema
+- `osint-grid.py`: command-line search and export utility
+- `docs/`: project documentation
 
-## Example record
+## Use
 
-```json
-{
-  "id": "us-business-search",
-  "name": "U.S. Secretary of State Business Search",
-  "url": "https://example.gov/business-search",
-  "category": "corporate",
-  "jurisdiction": "United States",
-  "description": "Business entity and registration lookup database.",
-  "status": "active"
-}
+```sh
+python osint-grid.py stats
+python osint-grid.py list-states
+python osint-grid.py search-state "New Jersey"
+python osint-grid.py search-state "California" "court"
+python osint-grid.py search-federal "patent"
+python osint-grid.py export
 ```
 
-## Live tool
+## Validation
 
-https://theosintvault.io/osint-grid
+Install `jsonschema` and validate the catalog:
 
-## Responsible use
+```sh
+python -m pip install jsonschema
+python -c "import json,jsonschema; s=json.load(open('data/sources.schema.json')); d=json.load(open('data/sources.json')); jsonschema.validate(d,s)"
+```
 
-The OSINT Grid is an index of public sources. It does not grant permission to access restricted systems or use information unlawfully. Check each source's current availability, terms, privacy requirements, and applicable law before using it.
-
-## Contributing
-
-Suggestions and corrections are welcome. Review `CONTRIBUTING.md` before opening a pull request.
-
-## Maintainer
-
-The OSINT Vault
-
-Contact: theosintvault@gmail.com
+The catalog is an index. Confirm current availability and access terms with each source before relying on it.
