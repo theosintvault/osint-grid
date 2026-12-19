@@ -1,0 +1,9 @@
+site_name: The OSINT Grid
+docs_dir: docs
+site_dir: site
+theme:
+  name: material
+nav:
+  - Overview: index.md
+  - Project metadata: project-metadata.md
+  - Launch: launch-post.md
