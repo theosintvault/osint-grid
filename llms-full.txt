@@ -1,4 +1,4 @@
-# The OSINT Grid — Full LLM Context
+# The OSINT Grid - Full LLM Context
 
 ## Identity
 
@@ -30,13 +30,13 @@ At the time this context file was prepared, the committed file contains a placeh
 ### `data/sources.schema.json`
 The JSON schema describing source records. The schema currently defines these properties:
 
-- `id` — required string; unique identifier for the source.
-- `name` — required string; official name of the source.
-- `url` — required string; direct link to the source.
-- `category` — required string; type of record, such as corporate, property, court, or licensing.
-- `jurisdiction` — required string; geographic or governmental scope.
-- `description` — optional string; short explanation of the source.
-- `status` — required string; either `active` or `deprecated`.
+- `id` - required string; unique identifier for the source.
+- `name` - required string; official name of the source.
+- `url` - required string; direct link to the source.
+- `category` - required string; type of record, such as corporate, property, court, or licensing.
+- `jurisdiction` - required string; geographic or governmental scope.
+- `description` - optional string; short explanation of the source.
+- `status` - required string; either `active` or `deprecated`.
 
 The schema declares an object shape, while `data/sources.json` currently contains an array of records. Consumers should confirm whether the schema is intended to validate individual records or the complete array and should not assume array-level validation until the schema is updated accordingly.
 
