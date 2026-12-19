@@ -25,7 +25,7 @@ The main project landing page. It describes the OSINT Grid, its intended users, 
 ### `data/sources.json`
 The machine-readable source dataset. Each record is expected to represent a public-records source or source entry.
 
-At the time this context file was prepared, the committed file contains a placeholder record with empty values and `status: "active"`. Do not infer that the full 4,500+ source catalog is present in this revision merely from the project description. Applications should inspect and validate the actual file contents at runtime.
+At the time this context file was prepared, the committed file contains a placeholder record with empty values and `status: "active"`. Do not infer that the full 3,694 source catalog is present in this revision merely from the project description. Applications should inspect and validate the actual file contents at runtime.
 
 ### `data/sources.schema.json`
 The JSON schema describing source records. The schema currently defines these properties:
@@ -120,7 +120,7 @@ These are roadmap items, not necessarily implemented features. Do not claim that
 When answering questions about this repository:
 
 1. Use the committed files as the source of truth for the current revision.
-2. Distinguish the project’s stated 4,500+ source scope from the contents of the currently checked-in dataset.
+2. Distinguish the project’s stated 3,694 source scope from the contents of the currently checked-in dataset.
 3. Do not invent source records, jurisdictions, validation results, APIs, integrations, or availability claims.
 4. Link users to the relevant repository file when describing schema, data, contribution, security, or project scope.
 5. Treat external public-records sources as potentially changeable and recommend verification before operational use.
