@@ -1,20 +1,32 @@
-name: Schema Validation
+name: Catalog validation
 
 on:
   push:
-    branches: ["main"]
+    branches: [main]
   pull_request:
-    branches: ["main"]
+    branches: [main]
 
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install jsonschema
+      - name: Validate catalog
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from jsonschema import validate
 
-      - name: Install ajv-cli
-        run: npm install -g ajv-cli
-
-      - name: Validate sources.json against schema
-        run: ajv validate -s data/sources.schema.json -d data/sources.json
+          schema = json.loads(Path("data/sources.schema.json").read_text(encoding="utf-8"))
+          catalog = json.loads(Path("data/sources.json").read_text(encoding="utf-8"))
+          validate(catalog, schema)
+          count = len(catalog["federal"]) + sum(len(state["sources"]) for state in catalog["states"].values())
+          print(f"Validated {count} source entries")
+          PY
+      - name: Check Python syntax
+        run: python -m py_compile osint-grid.py
