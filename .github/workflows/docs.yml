@@ -1,4 +1,4 @@
-name: Build Docs
+name: Build and Deploy Docs
 
 on:
   push:
@@ -9,8 +9,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 jobs:
   build:
@@ -22,3 +20,10 @@ jobs:
           python-version: "3.11"
       - run: python -m pip install mkdocs mkdocs-material
       - run: mkdocs build --clean
+      - name: Publish documentation
+        if: github.event_name != 'pull_request'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site
+          publish_branch: gh-pages
