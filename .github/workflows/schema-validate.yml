@@ -14,7 +14,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: python -m pip install jsonschema
+      - run: python -m pip install jsonschema pytest
       - name: Validate catalog
         run: |
           python - <<'PY'
@@ -28,5 +28,7 @@ jobs:
           count = len(catalog["federal"]) + sum(len(state["sources"]) for state in catalog["states"].values())
           print(f"Validated {count} source entries")
           PY
+      - name: Run catalog tests
+        run: python -m pytest -q
       - name: Check Python syntax
         run: python -m py_compile osint-grid.py
