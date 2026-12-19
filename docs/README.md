@@ -4,7 +4,7 @@ This directory contains project-level documentation for the OSINT Grid.
 
 ## Files
 
-- `overview.md` — mission, categories, purpose, and roadmap
+- `overview.md` - mission, categories, purpose, and roadmap
 
 ## Overview
 
