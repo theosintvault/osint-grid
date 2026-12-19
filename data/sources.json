@@ -501,7 +501,17 @@
           "name": "Winston County",
           "url": "https://isv.kcsgis.com/al.winston_revenue/"
         }
-      ]
+      ],
+      "source_count": 75,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Alaska": {
       "abbrev": "AK",
@@ -694,7 +704,17 @@
           "name": "Yukon-Koyukuk Census Area",
           "url": "https://dnr.alaska.gov/ssd/recoff/search"
         }
-      ]
+      ],
+      "source_count": 52,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "Vital Records"
+      ],
+      "cat_count": 6
     },
     "Arizona": {
       "abbrev": "AZ",
@@ -811,7 +831,17 @@
           "name": "Inmate Search",
           "url": "https://azcorrections.gov/inmate_datasearch/"
         }
-      ]
+      ],
+      "source_count": 31,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Arkansas": {
       "abbrev": "AR",
@@ -1152,7 +1182,17 @@
           "name": "Yell County",
           "url": "https://www.arcountydata.com/county.asp?county=yell"
         }
-      ]
+      ],
+      "source_count": 86,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "California": {
       "abbrev": "CA",
@@ -1685,7 +1725,19 @@
           "name": "San Mateo County",
           "url": "https://smcacre.gov/assessor"
         }
-      ]
+      ],
+      "source_count": 153,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "UCC Filings",
+        "Voter Data"
+      ],
+      "cat_count": 8
     },
     "Colorado": {
       "abbrev": "CO",
@@ -1958,7 +2010,16 @@
           "name": "Washington County",
           "url": "https://washingtoncounty.colorado.gov/departments/assessor"
         }
-      ]
+      ],
+      "source_count": 80,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 5
     },
     "Connecticut": {
       "abbrev": "CT",
@@ -2615,7 +2676,18 @@
           "name": "Assessor - Property Search",
           "url": "https://www.franklinct.gov/1324/Public-Records-Search"
         }
-      ]
+      ],
+      "source_count": 179,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "Vital Records"
+      ],
+      "cat_count": 7
     },
     "Delaware": {
       "abbrev": "DE",
@@ -2688,7 +2760,18 @@
           "name": "Regrid - Delaware Parcel Data & Mapping",
           "url": "https://app.regrid.com/us/de"
         }
-      ]
+      ],
+      "source_count": 18,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "Vital Records"
+      ],
+      "cat_count": 7
     },
     "District Of Columbia": {
       "abbrev": "DC",
@@ -2705,7 +2788,12 @@
           "name": "District of Columbia",
           "url": "https://os.dc.gov/page/office-public-records-and-archives"
         }
-      ]
+      ],
+      "source_count": 3,
+      "categories": [
+        "Public Records"
+      ],
+      "cat_count": 1
     },
     "Florida": {
       "abbrev": "FL",
@@ -3526,7 +3614,18 @@
           "name": "Washington County Tax Assessors - QPublic Parcel Search",
           "url": "https://qpublic.net/ga/washington/"
         }
-      ]
+      ],
+      "source_count": 248,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "Voter Data"
+      ],
+      "cat_count": 7
     },
     "Georgia": {
       "abbrev": "GA",
@@ -4179,7 +4278,17 @@
           "name": "NETR Online - Georgia Public Records Directory",
           "url": "https://publicrecords.netronline.com/state/GA"
         }
-      ]
+      ],
+      "source_count": 175,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Hawaii": {
       "abbrev": "HI",
@@ -4312,7 +4421,19 @@
           "name": "Maui County",
           "url": "https://payments.ehawaii.gov/"
         }
-      ]
+      ],
+      "source_count": 34,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "UCC Filings",
+        "Vital Records"
+      ],
+      "cat_count": 8
     },
     "Idaho": {
       "abbrev": "ID",
@@ -4601,7 +4722,17 @@
           "name": "Twin Falls County Recorder - Deed Records",
           "url": "https://www.twinfallscounty.org/recorder"
         }
-      ]
+      ],
+      "source_count": 106,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Illinois": {
       "abbrev": "IL",
@@ -5162,7 +5293,17 @@
           "name": "Washington County Assessor - Property Search",
           "url": "https://www.washingtonco.illinois.gov/"
         }
-      ]
+      ],
+      "source_count": 171,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Indiana": {
       "abbrev": "IN",
@@ -5451,7 +5592,17 @@
           "name": "NETR Online - Indiana Public Records Directory",
           "url": "https://publicrecords.netronline.com/state/IN"
         }
-      ]
+      ],
+      "source_count": 71,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Iowa": {
       "abbrev": "IA",
@@ -6000,7 +6151,17 @@
           "name": "Webster County",
           "url": "https://webstercounty.iowa.gov"
         }
-      ]
+      ],
+      "source_count": 182,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Kansas": {
       "abbrev": "KS",
@@ -6245,7 +6406,16 @@
           "name": "NETR Online - Kansas Public Records Directory",
           "url": "https://publicrecords.netronline.com/state/KS"
         }
-      ]
+      ],
+      "source_count": 117,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 5
     },
     "Kentucky": {
       "abbrev": "KY",
@@ -7034,7 +7204,17 @@
           "name": "Woodford County PVA - Property Search",
           "url": "https://qpublic.net/ky/woodford/"
         }
-      ]
+      ],
+      "source_count": 248,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Louisiana": {
       "abbrev": "LA",
@@ -7075,7 +7255,19 @@
           "name": "Orleans Parish",
           "url": "https://www.nola.gov/"
         }
-      ]
+      ],
+      "source_count": 71,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "UCC Filings",
+        "Voter Data"
+      ],
+      "cat_count": 8
     },
     "Maine": {
       "abbrev": "ME",
@@ -7184,7 +7376,17 @@
           "name": "Maine State Archives - Historical Land Records",
           "url": "https://archives.maine.gov/"
         }
-      ]
+      ],
+      "source_count": 26,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "Vital Records"
+      ],
+      "cat_count": 6
     },
     "Maryland": {
       "abbrev": "MD",
@@ -7333,7 +7535,17 @@
           "name": "NETR Online - Maryland Public Records Directory",
           "url": "https://publicrecords.netronline.com/state/MD"
         }
-      ]
+      ],
+      "source_count": 38,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "Voter Data"
+      ],
+      "cat_count": 6
     },
     "Massachusetts": {
       "abbrev": "MA",
@@ -7450,7 +7662,17 @@
           "name": "Worcester County",
           "url": "https://www.masslandrecords.com/"
         }
-      ]
+      ],
+      "source_count": 28,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "Vital Records"
+      ],
+      "cat_count": 6
     },
     "Michigan": {
       "abbrev": "MI",
@@ -7775,7 +7997,17 @@
           "name": "Wexford County",
           "url": "https://www.wexfordcounty.org"
         }
-      ]
+      ],
+      "source_count": 90,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Minnesota": {
       "abbrev": "MN",
@@ -8116,7 +8348,17 @@
           "name": "Wright County",
           "url": "https://www.co.wright.mn.us"
         }
-      ]
+      ],
+      "source_count": 93,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Mississippi": {
       "abbrev": "MS",
@@ -8357,7 +8599,17 @@
           "name": "Yazoo County Tax Assessor/Collector - Property Search",
           "url": "https://www.yazoocounty.net/"
         }
-      ]
+      ],
+      "source_count": 91,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Missouri": {
       "abbrev": "MO",
@@ -8890,7 +9142,18 @@
           "name": "Recorder of Deeds: Land Records",
           "url": "https://www.wrightcountymo.gov/recorder/"
         }
-      ]
+      ],
+      "source_count": 205,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "Voter Data"
+      ],
+      "cat_count": 7
     },
     "Montana": {
       "abbrev": "MT",
@@ -9043,7 +9306,17 @@
           "name": "NETR Online - Montana Public Records Directory",
           "url": "https://publicrecords.netronline.com/state/MT"
         }
-      ]
+      ],
+      "source_count": 63,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Nebraska": {
       "abbrev": "NE",
@@ -9260,7 +9533,17 @@
           "name": "Brown County",
           "url": "https://browncounty.ne.gov/assessor"
         }
-      ]
+      ],
+      "source_count": 100,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Nevada": {
       "abbrev": "NV",
@@ -9357,7 +9640,17 @@
           "name": "White Pine County",
           "url": "https://www.whitepinecounty.net"
         }
-      ]
+      ],
+      "source_count": 25,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "New Hampshire": {
       "abbrev": "NH",
@@ -9418,7 +9711,19 @@
           "name": "SearchSystems: New Hampshire Recorded Documents (All Counties)",
           "url": "https://www.searchsystems.net/us/nh/recorded-documents"
         }
-      ]
+      ],
+      "source_count": 19,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "UCC Filings",
+        "Vital Records"
+      ],
+      "cat_count": 8
     },
     "New Jersey": {
       "abbrev": "NJ",
@@ -9519,7 +9824,18 @@
           "name": "Sussex County",
           "url": "https://www.sussexcountyclerk.com/"
         }
-      ]
+      ],
+      "source_count": 28,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "Vital Records"
+      ],
+      "cat_count": 7
     },
     "New Mexico": {
       "abbrev": "NM",
@@ -9680,7 +9996,17 @@
           "name": "Valencia County",
           "url": "http://www.co.valencia.nm.us/235/County-Clerk"
         }
-      ]
+      ],
+      "source_count": 40,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "Voter Data"
+      ],
+      "cat_count": 6
     },
     "New York": {
       "abbrev": "NY",
@@ -10045,7 +10371,19 @@
           "name": "Cattaraugus County",
           "url": "https://www.cattco.gov/clerks-office"
         }
-      ]
+      ],
+      "source_count": 98,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "Vital Records",
+        "Voter Data"
+      ],
+      "cat_count": 8
     },
     "North Carolina": {
       "abbrev": "NC",
@@ -10386,7 +10724,18 @@
           "name": "Wilson County",
           "url": "https://www.wilsondeeds.com/"
         }
-      ]
+      ],
+      "source_count": 110,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "Vital Records"
+      ],
+      "cat_count": 7
     },
     "North Dakota": {
       "abbrev": "ND",
@@ -10567,7 +10916,15 @@
           "name": "Williams County",
           "url": "https://www.williamsnd.com/"
         }
-      ]
+      ],
+      "source_count": 61,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Licensing",
+        "Property Records"
+      ],
+      "cat_count": 4
     },
     "Ohio": {
       "abbrev": "OH",
@@ -10876,7 +11233,17 @@
           "name": "Wyandot County",
           "url": "https://www.co.wyandot.oh.us"
         }
-      ]
+      ],
+      "source_count": 94,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Oklahoma": {
       "abbrev": "OK",
@@ -10989,7 +11356,14 @@
           "name": "Blaine County",
           "url": "https://blaine.okcounties.org/offices/county-assessor"
         }
-      ]
+      ],
+      "source_count": 81,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Licensing"
+      ],
+      "cat_count": 3
     },
     "Oregon": {
       "abbrev": "OR",
@@ -11154,7 +11528,16 @@
           "name": "Yamhill County",
           "url": "https://www.co.yamhill.or.us"
         }
-      ]
+      ],
+      "source_count": 41,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 5
     },
     "Pennsylvania": {
       "abbrev": "PA",
@@ -11439,7 +11822,17 @@
           "name": "Northumberland County",
           "url": "https://northumberlandco.org"
         }
-      ]
+      ],
+      "source_count": 77,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Rhode Island": {
       "abbrev": "RI",
@@ -11648,7 +12041,18 @@
           "name": "Washington County",
           "url": "https://www.ri.gov/towns/landtaxdata/"
         }
-      ]
+      ],
+      "source_count": 53,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "Vital Records"
+      ],
+      "cat_count": 7
     },
     "South Carolina": {
       "abbrev": "SC",
@@ -11861,7 +12265,18 @@
           "name": "York County",
           "url": "https://www.yorkcountygov.com/"
         }
-      ]
+      ],
+      "source_count": 54,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "UCC Filings"
+      ],
+      "cat_count": 7
     },
     "South Dakota": {
       "abbrev": "SD",
@@ -12078,7 +12493,17 @@
           "name": "Roberts County",
           "url": "https://roberts.sdcounties.org/"
         }
-      ]
+      ],
+      "source_count": 73,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Tennessee": {
       "abbrev": "TN",
@@ -12419,7 +12844,17 @@
           "name": "Wilson County",
           "url": "https://www.wilsoncountytn.gov/"
         }
-      ]
+      ],
+      "source_count": 104,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Texas": {
       "abbrev": "TX",
@@ -13448,7 +13883,18 @@
           "name": "Milam County",
           "url": "https://www.milamcounty.net/"
         }
-      ]
+      ],
+      "source_count": 285,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "UCC Filings",
+        "Voter Data"
+      ],
+      "cat_count": 7
     },
     "Utah": {
       "abbrev": "UT",
@@ -13581,7 +14027,17 @@
           "name": "Weber County",
           "url": "https://www.webercountyutah.gov/"
         }
-      ]
+      ],
+      "source_count": 38,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Vermont": {
       "abbrev": "VT",
@@ -13638,7 +14094,19 @@
           "name": "Windham County Clerk: Land Records (Newfane)",
           "url": "https://www.windhamcountyvt.gov/"
         }
-      ]
+      ],
+      "source_count": 28,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "Vital Records",
+        "Voter Data"
+      ],
+      "cat_count": 8
     },
     "Virginia": {
       "abbrev": "VA",
@@ -14143,7 +14611,17 @@
           "name": "Newport News city",
           "url": "https://nngov.com"
         }
-      ]
+      ],
+      "source_count": 142,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Washington": {
       "abbrev": "WA",
@@ -14400,7 +14878,17 @@
           "name": "Cowlitz County - Property Search",
           "url": "https://www.cowlitzinfo.net/"
         }
-      ]
+      ],
+      "source_count": 66,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Licensing",
+        "Property Records",
+        "Sex Offender",
+        "Voter Data"
+      ],
+      "cat_count": 6
     },
     "West Virginia": {
       "abbrev": "WV",
@@ -14589,7 +15077,16 @@
           "name": "Sex Offender Registry",
           "url": "https://apps.wv.gov/StatePolice/SexOffender/Disclaimer"
         }
-      ]
+      ],
+      "source_count": 65,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 5
     },
     "Wisconsin": {
       "abbrev": "WI",
@@ -14918,7 +15415,17 @@
           "name": "39 counties",
           "url": "https://wisconsin.propertychecker.com/"
         }
-      ]
+      ],
+      "source_count": 84,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     },
     "Wyoming": {
       "abbrev": "WY",
@@ -15031,7 +15538,17 @@
           "name": "Weston County",
           "url": "https://www.westongov.com/"
         }
-      ]
+      ],
+      "source_count": 29,
+      "categories": [
+        "Business Records",
+        "Court Records",
+        "Inmate Search",
+        "Licensing",
+        "Property Records",
+        "Sex Offender"
+      ],
+      "cat_count": 6
     }
   }
 }
