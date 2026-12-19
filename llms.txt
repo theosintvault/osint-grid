@@ -37,7 +37,7 @@ Use `data/sources.json` together with `data/sources.schema.json` when consuming 
 
 ## Important notes
 
-- The repository describes the OSINT Grid as a 4,500+ source project, but the currently committed `data/sources.json` should be treated as the authoritative dataset for this revision.
+- The repository describes the OSINT Grid as a 3,694 source project, but the currently committed `data/sources.json` should be treated as the authoritative dataset for this revision.
 - Source availability, coverage, access requirements, and terms may change. Verify information before relying on it.
 - This project is an index and documentation resource; it does not endorse unlawful access, harassment, privacy violations, or misuse of personal information.
 
