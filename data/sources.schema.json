@@ -18,24 +18,7 @@
       "type": "object",
       "minProperties": 51,
       "additionalProperties": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": [
-          "abbrev",
-          "sources"
-        ],
-        "properties": {
-          "abbrev": {
-            "type": "string",
-            "pattern": "^[A-Z]{2}$"
-          },
-          "sources": {
-            "type": "array",
-            "items": {
-              "$ref": "#/$defs/source"
-            }
-          }
-        }
+        "$ref": "#/$defs/state"
       }
     }
   },
@@ -55,6 +38,43 @@
         "url": {
           "type": "string",
           "minLength": 1
+        }
+      }
+    },
+    "state": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "abbrev",
+        "sources",
+        "source_count",
+        "categories",
+        "cat_count"
+      ],
+      "properties": {
+        "abbrev": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        },
+        "source_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "categories": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "cat_count": {
+          "type": "integer",
+          "minimum": 0
         }
       }
     }
