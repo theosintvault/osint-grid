@@ -13,7 +13,21 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Install link checker
-        run: npm install -g broken-link-checker
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y jq
+          npm install -g broken-link-checker
 
-      - name: Run link checker on sources.json
-        run: blc --input data/sources.json --recursive --verbose
+      - name: Run link checker on catalog URLs
+        shell: bash
+        run: |
+          set -uo pipefail
+          failed=0
+          while IFS= read -r url; do
+            echo "::group::Checking $url"
+            if ! blc "$url" --verbose; then
+              failed=1
+            fi
+            echo "::endgroup::"
+          done < <(jq -r '.. | objects | .url? // empty' data/sources.json | sort -u)
+          exit "$failed"
