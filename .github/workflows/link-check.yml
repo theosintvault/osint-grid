@@ -58,7 +58,7 @@ jobs:
                       if error.code in (401, 403, 429):
                           return url, error.code, "restricted"
                       return url, error.code, "failed"
-                  except (urllib.error.URLError, TimeoutError, ValueError) as error:
+                  except (urllib.error.URLError, TimeoutError, ValueError, OSError) as error:
                       return url, None, str(error)
               return url, None, "unsupported response"
 
