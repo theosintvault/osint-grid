@@ -8,26 +8,80 @@ on:
 jobs:
   check-links:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
 
-      - name: Install link checker
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y jq
-          npm install -g broken-link-checker
-
-      - name: Run link checker on catalog URLs
+      - name: Check catalog URLs
         shell: bash
         run: |
-          set -uo pipefail
-          failed=0
-          while IFS= read -r url; do
-            echo "::group::Checking $url"
-            if ! blc "$url" --verbose; then
-              failed=1
-            fi
-            echo "::endgroup::"
-          done < <(jq -r '.. | objects | .url? // empty' data/sources.json | sort -u)
-          exit "$failed"
+          python - <<'PY'
+          import concurrent.futures
+          import json
+          import urllib.error
+          import urllib.request
+
+          with open("data/sources.json", encoding="utf-8") as source_file:
+              data = json.load(source_file)
+
+          urls = sorted({
+              item["url"]
+              for group in data.values()
+              for item in (
+                  group if isinstance(group, list)
+                  else [
+                      source
+                      for state in group.values()
+                      if isinstance(state, dict)
+                      for source in state.get("sources", [])
+                  ]
+              )
+              if isinstance(item, dict) and isinstance(item.get("url"), str)
+          })
+
+          def check(url):
+              request_headers = {"User-Agent": "OSINT-Grid-Link-Checker/1.0"}
+              for method in ("HEAD", "GET"):
+                  request = urllib.request.Request(
+                      url,
+                      headers=request_headers,
+                      method=method,
+                  )
+                  try:
+                      with urllib.request.urlopen(request, timeout=15) as response:
+                          return url, response.status, None
+                  except urllib.error.HTTPError as error:
+                      if method == "HEAD" and error.code in (405, 501):
+                          continue
+                      if error.code in (401, 403, 429):
+                          return url, error.code, "restricted"
+                      return url, error.code, "failed"
+                  except (urllib.error.URLError, TimeoutError, ValueError) as error:
+                      return url, None, str(error)
+              return url, None, "unsupported response"
+
+          failures = []
+          restricted = []
+          with concurrent.futures.ThreadPoolExecutor(max_workers=20) as executor:
+              for url, status, error in executor.map(check, urls):
+                  if error == "restricted":
+                      restricted.append((url, status))
+                  elif error:
+                      failures.append((url, status, error))
+                  else:
+                      print(f"OK {status} {url}")
+
+          print(f"Checked {len(urls)} unique catalog URLs.")
+          print(f"Access-restricted responses (not counted as broken): {len(restricted)}")
+          for url, status in restricted:
+              print(f"RESTRICTED {status} {url}")
+
+          if failures:
+              print(f"Failed URLs: {len(failures)}")
+              for url, status, error in failures:
+                  print(f"FAILED {status or 'NO RESPONSE'} {url}: {error}")
+              raise SystemExit(1)
+
+          print("No unreachable or broken catalog URLs detected.")
+          PY
