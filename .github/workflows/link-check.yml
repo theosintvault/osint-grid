@@ -1,6 +1,11 @@
 name: Link Checker
 
 on:
+  push:
+    branches: ["main"]
+    paths:
+      - "data/sources.json"
+      - ".github/workflows/link-check.yml"
   schedule:
     - cron: "0 3 * * *"
   workflow_dispatch:
@@ -41,13 +46,9 @@ jobs:
           })
 
           def check(url):
-              request_headers = {"User-Agent": "OSINT-Grid-Link-Checker/1.0"}
+              headers = {"User-Agent": "OSINT-Grid-Link-Checker/1.0"}
               for method in ("HEAD", "GET"):
-                  request = urllib.request.Request(
-                      url,
-                      headers=request_headers,
-                      method=method,
-                  )
+                  request = urllib.request.Request(url, headers=headers, method=method)
                   try:
                       with urllib.request.urlopen(request, timeout=15) as response:
                           return url, response.status, None
