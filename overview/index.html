@@ -19,7 +19,7 @@
     
     
       
-        <title>OSINT Grid Overview - The OSINT Grid</title>
+        <title>OSINT Grid - The OSINT Grid</title>
       
     
     
@@ -60,7 +60,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#osint-grid-overview" class="md-skip">
+        <a href="#osint-grid" class="md-skip">
           Skip to content
         </a>
       
@@ -96,7 +96,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              OSINT Grid Overview
+              OSINT Grid
             
           </span>
         </div>
@@ -293,10 +293,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#catalog-structure" class="md-nav__link">
+  <a href="#catalog-file" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Catalog structure
+        Catalog file
       
     </span>
   </a>
@@ -304,10 +304,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#command-line-utility" class="md-nav__link">
+  <a href="#python-utility" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Command-line utility
+        Python utility
       
     </span>
   </a>
@@ -315,10 +315,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#data-maintenance" class="md-nav__link">
+  <a href="#updating-the-catalog" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Data maintenance
+        Updating the catalog
       
     </span>
   </a>
@@ -342,14 +342,20 @@
 
 
 
-<h1 id="osint-grid-overview">OSINT Grid Overview</h1>
-<p>The OSINT Grid catalog contains 3,694 source entries: 63 federal sources and 3,631 state and district sources across 51 records.</p>
-<h2 id="catalog-structure">Catalog structure</h2>
-<p>The data file has two top-level properties. <code>federal</code> is an array of source objects. <code>states</code> is an object keyed by state name. Each state value contains a two-letter <code>abbrev</code> and a <code>sources</code> array. Every source object contains a <code>name</code> and <code>url</code>.</p>
-<h2 id="command-line-utility">Command-line utility</h2>
-<p><code>osint-grid.py</code> reads this structure directly from <code>data/sources.json</code>. It supports state searches, federal searches, catalog statistics, state listing, and JSON export.</p>
-<h2 id="data-maintenance">Data maintenance</h2>
-<p>The total is calculated from the current arrays at runtime. Source names and URLs are retained as supplied in the catalog. Check availability and access terms with the source owner before use.</p>
+<h1 id="osint-grid">OSINT Grid</h1>
+<p>The catalog contains 3,694 entries: 63 federal sources and 3,631 state and district sources.</p>
+<h2 id="catalog-file">Catalog file</h2>
+<p><code>data/sources.json</code> has two top-level keys:</p>
+<ul>
+<li><code>federal</code>: an array of federal source records.</li>
+<li><code>states</code>: an object keyed by state name. Each state has an abbreviation and a list of source records.</li>
+</ul>
+<p>Each source record contains a name and URL.</p>
+<h2 id="python-utility">Python utility</h2>
+<p><code>osint-grid.py</code> reads the local JSON file. It can list states, show catalog counts, search state or federal entries, and export the catalog as JSON.</p>
+<p>The CLI does not open or test the URLs. Check the source website before using a link in an investigation.</p>
+<h2 id="updating-the-catalog">Updating the catalog</h2>
+<p>Keep source names and URLs tied to the correct agency or office. Prefer official government pages. Validate changes against <code>data/sources.schema.json</code> and run the tests before committing.</p>
 
 
 
