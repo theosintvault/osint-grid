@@ -1,31 +1,26 @@
 # The OSINT Grid
 
-The OSINT Grid is a catalog of 3,694 public-record source entries maintained by The OSINT Vault.
+The OSINT Grid is a public-record website catalog maintained in this repository.
 
-## Verified count
+The current catalog has 3,694 entries: 63 federal sources and 3,631 state and district sources. Counts come from the arrays in `data/sources.json`.
 
-The committed `data/sources.json` contains 63 federal entries and 3,631 entries across 51 state and district records. Total: 3,694. The count is calculated from the JSON arrays.
+## Files
 
-## What this repository contains
-
-- `data/sources.json`: catalog of source names and URLs.
-- `data/sources.schema.json`: schema for the catalog structure.
-- `osint-grid.py`: local Python CLI for listing states, searching state and federal entries, reporting counts, and exporting JSON.
+- `data/sources.json`: source names and URLs.
+- `data/sources.schema.json`: JSON schema.
+- `osint-grid.py`: Python CLI for catalog counts, state lists, searches, and JSON export.
 - `tests/test_catalog.py`: catalog tests.
 - `docs/`: project documentation.
-- `llms.txt` and `llms-full.txt`: project descriptions for machine readers.
 
-## Data shape
+## Data format
 
-The JSON object has two top-level keys: `federal`, an array of source objects, and `states`, an object keyed by state name. Each state value contains an abbreviation and a source array. Each source object contains a name and URL.
+The JSON file has a `federal` array and a `states` object. Each state entry contains an abbreviation and a source array. Each source record contains a name and URL.
 
-## Privacy and execution
+## CLI behavior
 
-The Python CLI reads the committed JSON file from disk. It does not make network requests or open the source URLs. The catalog itself contains public URLs. Users open those sources separately.
+The Python CLI reads the local JSON file. It does not open the source URLs or check whether the websites are online.
 
 ## Links
 
-- Live directory: https://theosintvault.io/osint-grid
+- Directory: https://theosintvault.io/osint-grid
 - Repository: https://github.com/theosintvault/osint-grid
-- Schema: data/sources.schema.json
-- Dataset: data/sources.json
