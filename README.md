@@ -1,5 +1,7 @@
 # The OSINT Grid
 
+> Note: This repository tracks the catalog, schema, Python CLI, documentation, and issue reports for The OSINT Grid. The web directory runs at https://theosintvault.io/osint-grid and its frontend source is not hosted here.
+
 A searchable catalog of 3,694 public-record source entries. Use the Python CLI to search the catalog by state or federal source name and URL.
 
 ## Input and output
@@ -29,7 +31,7 @@ python osint-grid.py export
 - `CHANGELOG.md`, `RELEASE_NOTES.md`: release history.
 - `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`, `SUPPORT.md`: project policies.
 - `LICENSE`: license.
-- `TOOLKIT.md`: relationship to the OSINT Vault projects.
+- `TOOLKIT.md`: relationship to related OSINT Vault repositories.
 - `data/README.md`: catalog format notes.
 - `data/metadata/tool.json`: tool metadata.
 - `data/sources.json`: the 3,694-entry catalog.
