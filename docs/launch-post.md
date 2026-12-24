@@ -1,27 +1,13 @@
-# Launch post
+# The OSINT Grid
 
-## The OSINT Grid is now public
+I built the OSINT Grid to keep public-record websites in one place instead of searching for the same agency pages over and over.
 
-The OSINT Grid is a practical directory of public-records sources for investigators, researchers, journalists, compliance teams, and due diligence work.
+The catalog currently has 3,694 entries: 63 federal sources and 3,631 state and district sources. It includes links to public property, court, business, licensing, and government records.
 
-It brings business registries, property records, court systems, licensing databases, government directories, and other public sources into one organized project.
+The catalog is public and stored as JSON. The repository also has a schema, a Python search and export script, tests, and instructions for submitting corrections.
 
-The repository includes:
+Catalog: https://github.com/theosintvault/osint-grid
 
-- a machine-readable source catalog
-- a JSON schema for consistent records
-- documentation for contributors
-- project context for developers and research tools
-- a roadmap for validation, APIs, analytics, and broader coverage
+Directory: https://theosintvault.io/osint-grid
 
-The goal is simple: make it easier to find the right public source before starting research.
-
-Use the repository here:
-https://github.com/theosintvault/osint-grid
-
-Live tool:
-https://theosintvault.io/osint-grid
-
-Corrections, source suggestions, and documentation improvements are welcome. Please review the contribution guide before submitting changes.
-
-Use public information responsibly. Always check a source's current terms, availability, and legal requirements.
+If a link has moved or an entry is wrong, open an issue with the source name and the correct URL. Check the page before submitting it. A link in the catalog is a starting point, not a guarantee that the site is available.
