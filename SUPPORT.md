@@ -1,24 +1,9 @@
-# Support for The OSINT Grid
+# Support
 
-If you need help using The OSINT Grid or have questions about the dataset, this page outlines the available support channels.
+Use the [GitHub issue tracker](https://github.com/theosintvault/osint-grid/issues) for questions about the catalog, incorrect entries, and problems with the Python utility.
 
-## General Questions
-For general inquiries about the project, open a GitHub issue:
-https://github.com/theosintvault/osint-grid/issues
+For a broken or outdated source, include its name and URL. If you found the replacement page, include that URL too.
 
-## Bug Reports
-If you encounter a broken link, incorrect category, or dataset error:
-- Open an issue with clear details
-- Include the source name and URL
-- Provide steps to reproduce if applicable
+For a code problem, include the command you ran and the error you received.
 
-## Feature Requests
-If you want to suggest improvements or new capabilities:
-- Open a feature request issue
-- Describe the use case and expected behavior
-
-## Direct Contact
-For private or sensitive matters:
-theosintvault@gmail.com
-
-Thank you for helping improve The OSINT Grid.
+Send private or sensitive matters to the contact address listed on the project website. Do not post case data, personal records, credentials, or other sensitive material in an issue.
