@@ -1,10 +1,9 @@
-# Integration with The OSINT Vault Toolkit
+# OSINT Grid and related repositories
 
-The OSINT Grid is part of The OSINT Vault’s broader investigative ecosystem.  
-This repository provides the dataset, metadata, and documentation that support the live tool and future integrations.
+The OSINT Grid is maintained in this repository. It contains a public-record source catalog, a JSON schema, a Python search/export CLI, tests, and documentation.
 
-## Main Toolkit Repository
-https://github.com/theosintvault/the-osint-vault-toolkit
+The separate VaultX repository contains Python query-generation and entity-pivot code:
+https://github.com/theosintvault/VaultX
 
-## Purpose of This File
-This file links the OSINT Grid to the primary toolkit, ensuring consistent structure, discoverability, and cross‑repository navigation within The OSINT Vault platform.
+The live OSINT Grid directory is:
+https://theosintvault.io/osint-grid
