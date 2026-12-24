@@ -26,21 +26,54 @@ python osint-grid.py export
 
 ## What is in this repo
 
-- `.editorconfig`, `.env.example`, `.gitattributes`, `.gitignore`: repository settings.
-- `.github/`: issue forms, pull request templates, and Actions workflows.
-- `CHANGELOG.md`, `RELEASE_NOTES.md`: release history.
-- `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`, `SUPPORT.md`: project policies.
-- `LICENSE`: license.
-- `TOOLKIT.md`: relationship to related OSINT Vault repositories.
-- `data/README.md`: catalog format notes.
-- `data/metadata/tool.json`: tool metadata.
-- `data/sources.json`: the 3,694-entry catalog.
-- `data/sources.schema.json`: JSON schema.
-- `docs/`: project documentation and launch copy.
-- `llms.txt`, `llms-full.txt`: machine-readable project descriptions.
-- `mkdocs.yml`: documentation site configuration.
-- `osint-grid.py`: local catalog search and export CLI.
-- `tests/test_catalog.py`: catalog tests.
+- `.editorconfig`
+- `.env.example`
+- `.gitattributes`
+- `.github/.github/workflows/labeler.yml`
+- `.github/.github/workflows/lint.yml`
+- `.github/.github/workflows/stale.yml`
+- `.github/FUNDING.yml`
+- `.github/ISSUE_TEMPLATE/bug_report.md`
+- `.github/ISSUE_TEMPLATE/bug_report.yml`
+- `.github/ISSUE_TEMPLATE/config.yml`
+- `.github/ISSUE_TEMPLATE/data_update.yml`
+- `.github/ISSUE_TEMPLATE/feature_request.md`
+- `.github/ISSUE_TEMPLATE/feature_request.yml`
+- `.github/PULL_REQUEST_TEMPLATE.md`
+- `.github/pull_request_template.md`
+- `.github/dependabot.yml`
+- `.github/workflows/dataset-diff.yml`
+- `.github/workflows/docs.yml`
+- `.github/workflows/format.yml`
+- `.github/workflows/link-check.yml`
+- `.github/workflows/publish.yml`
+- `.github/workflows/release-notes.yml`
+- `.github/workflows/schema-validate.yml`
+- `.github/workflows/tests.yml`
+- `.gitignore`
+- `CHANGELOG.md`
+- `CODE_OF_CONDUCT.md`
+- `CONTRIBUTING.md`
+- `LICENSE`
+- `README.md`
+- `RELEASE_NOTES.md`
+- `SECURITY.md`
+- `SUPPORT.md`
+- `TOOLKIT.md`
+- `data/README.md`
+- `data/metadata/tool.json`
+- `data/sources.json`
+- `data/sources.schema.json`
+- `docs/README.md`
+- `docs/index.md`
+- `docs/launch-post.md`
+- `docs/overview.md`
+- `docs/project-metadata.md`
+- `llms-full.txt`
+- `llms.txt`
+- `mkdocs.yml`
+- `osint-grid.py`
+- `tests/test_catalog.py`
 
 ## Validate the catalog
 
