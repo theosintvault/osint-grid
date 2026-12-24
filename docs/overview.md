@@ -1,15 +1,22 @@
-# OSINT Grid Overview
+# OSINT Grid
 
-The OSINT Grid catalog contains 3,694 source entries: 63 federal sources and 3,631 state and district sources across 51 records.
+The catalog contains 3,694 entries: 63 federal sources and 3,631 state and district sources.
 
-## Catalog structure
+## Catalog file
 
-The data file has two top-level properties. `federal` is an array of source objects. `states` is an object keyed by state name. Each state value contains a two-letter `abbrev` and a `sources` array. Every source object contains a `name` and `url`.
+`data/sources.json` has two top-level keys:
 
-## Command-line utility
+- `federal`: an array of federal source records.
+- `states`: an object keyed by state name. Each state has an abbreviation and a list of source records.
 
-`osint-grid.py` reads this structure directly from `data/sources.json`. It supports state searches, federal searches, catalog statistics, state listing, and JSON export.
+Each source record contains a name and URL.
 
-## Data maintenance
+## Python utility
 
-The total is calculated from the current arrays at runtime. Source names and URLs are retained as supplied in the catalog. Check availability and access terms with the source owner before use.
+`osint-grid.py` reads the local JSON file. It can list states, show catalog counts, search state or federal entries, and export the catalog as JSON.
+
+The CLI does not open or test the URLs. Check the source website before using a link in an investigation.
+
+## Updating the catalog
+
+Keep source names and URLs tied to the correct agency or office. Prefer official government pages. Validate changes against `data/sources.schema.json` and run the tests before committing.
