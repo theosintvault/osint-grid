@@ -1,5 +1,7 @@
 # The OSINT Grid
 
-The OSINT Grid is a searchable catalog of federal, state, and district public-records sources.
+The OSINT Grid is a catalog of federal, state, and district public-record websites.
 
-The catalog structure and command-line utility are documented in the repository README and the data catalog guide.
+The catalog is in `data/sources.json`. The Python CLI searches the local file and exports records as JSON. It does not visit the listed websites.
+
+See the [repository README](../README.md) for commands and [the data guide](../data/README.md) for the JSON structure.
