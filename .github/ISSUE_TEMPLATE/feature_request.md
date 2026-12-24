@@ -1,37 +1,32 @@
 name: Feature request
-about: Suggest an improvement or new capability for The OSINT Grid
+about: Request a change to the OSINT Grid
 title: ""
 labels: enhancement
 assignees: ""
 body:
-  - type: markdown
-    attributes:
-      value: |
-        Thanks for suggesting an improvement.
-
   - type: textarea
     id: problem
     attributes:
-      label: Problem or opportunity
-      description: What gap, pain point, or opportunity are you addressing?
-      placeholder: Describe the user need or project gap.
+      label: What needs to change?
+      description: Describe the problem you ran into or the task you cannot do.
+      placeholder: Explain what you were trying to do.
     validations:
       required: true
 
   - type: textarea
-    id: proposal
+    id: request
     attributes:
-      label: Proposed solution
-      description: Outline your proposed approach or feature.
-      placeholder: What would the ideal solution look like?
+      label: What should the tool do?
+      description: Describe the change you want.
+      placeholder: State the expected behavior.
     validations:
       required: true
 
   - type: textarea
     id: alternatives
     attributes:
-      label: Alternatives considered
-      description: List any alternatives or workarounds you considered.
+      label: Other ways you tried
+      description: Add any workaround or alternative you considered.
       placeholder: Optional.
     validations:
       required: false
@@ -39,8 +34,8 @@ body:
   - type: textarea
     id: additional
     attributes:
-      label: Additional context
-      description: Add references, examples, or notes that would help evaluation.
+      label: References
+      description: Add source URLs, examples, or other details.
       placeholder: Optional.
     validations:
       required: false
