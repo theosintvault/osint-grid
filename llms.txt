@@ -1,48 +1,31 @@
 # The OSINT Grid
 
-> A structured index of public-records sources curated by The OSINT Vault for investigations, research, due diligence, compliance, journalism, and OSINT workflows.
+The OSINT Grid is a catalog of 3,694 public-record source entries maintained by The OSINT Vault.
 
-## Primary resources
+## Verified count
 
-- [Repository README](README.md): Project purpose, use cases, roadmap, maintainer, and live tool reference.
-- [Overview](docs/overview.md): Project scope, source categories, and future development direction.
-- [Source schema](data/sources.schema.json): JSON schema for source records.
-- [Source dataset](data/sources.json): Machine-readable source index.
-- [Toolkit integration](TOOLKIT.md): Relationship to The OSINT Vault Toolkit.
-- [Changelog](CHANGELOG.md): Project version history.
-- [Contributing guide](contributing.md): Contribution expectations and workflow.
-- [Security policy](SECURITY.md): Security reporting guidance.
-- [Code of conduct](CODE_OF_CONDUCT.md): Community standards.
+The committed `data/sources.json` contains 63 federal entries and 3,631 entries across 51 state and district records. Total: 3,694. The count is calculated from the JSON arrays.
 
 ## What this repository contains
 
-- A machine-readable catalog of public-records sources.
-- Source metadata fields including identifier, name, URL, category, jurisdiction, description, and operational status.
-- Documentation for investigative and technical use.
-- A version-controlled foundation for future API, validation, analytics, and CLI integrations.
+- `data/sources.json`: catalog of source names and URLs.
+- `data/sources.schema.json`: schema for the catalog structure.
+- `osint-grid.py`: local Python CLI for listing states, searching state and federal entries, reporting counts, and exporting JSON.
+- `tests/test_catalog.py`: catalog tests.
+- `docs/`: project documentation.
+- `llms.txt` and `llms-full.txt`: project descriptions for machine readers.
 
-## Source categories
+## Data shape
 
-- Corporate and business registries
-- Property and land records
-- Court and case lookup systems
-- Licensing and permits
-- Government directories
-- Public databases
-- International records
+The JSON object has two top-level keys: `federal`, an array of source objects, and `states`, an object keyed by state name. Each state value contains an abbreviation and a source array. Each source object contains a name and URL.
 
-## Usage
+## Privacy and execution
 
-Use `data/sources.json` together with `data/sources.schema.json` when consuming or validating records programmatically. Treat each linked source as an entry point for lawful research, and confirm current availability and terms directly with the source provider.
-
-## Important notes
-
-- The repository describes the OSINT Grid as a 3,694 source project, but the currently committed `data/sources.json` should be treated as the authoritative dataset for this revision.
-- Source availability, coverage, access requirements, and terms may change. Verify information before relying on it.
-- This project is an index and documentation resource; it does not endorse unlawful access, harassment, privacy violations, or misuse of personal information.
+The Python CLI reads the committed JSON file from disk. It does not make network requests or open the source URLs. The catalog itself contains public URLs. Users open those sources separately.
 
 ## Links
 
-- Live tool: https://theosintvault.io/osint-grid
-- Maintainer: The OSINT Vault
-- Contact: theosintvault@gmail.com
+- Live directory: https://theosintvault.io/osint-grid
+- Repository: https://github.com/theosintvault/osint-grid
+- Schema: data/sources.schema.json
+- Dataset: data/sources.json
