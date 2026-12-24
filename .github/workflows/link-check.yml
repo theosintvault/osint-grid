@@ -74,6 +74,11 @@ jobs:
                           if attempt == 0:
                               continue
                           return url, None, str(error)
+                      except Exception as error:
+                          last_error = error
+                          if attempt == 0:
+                              continue
+                          return url, None, f"{type(error).__name__}: {error}"
                   if attempt == 0:
                       time.sleep(1)
               return url, None, str(last_error or "unsupported response")
