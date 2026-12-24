@@ -2,39 +2,16 @@
 
 Release date: September 17, 2026
 
-## Overview
+The first release contains the public-record catalog, its JSON schema, the Python search and export utility, tests, and repository documentation.
 
-The first public release of The OSINT Grid establishes the repository as a maintained directory of public-records sources and the data structure used to organize them.
+Each source record in the current catalog has two fields:
 
-## Included
+- `name`: the name of the agency, office, or source.
+- `url`: the source website.
 
-- Public project documentation
-- Machine-readable source catalog
-- JSON schema for source records
-- Data contribution guidance
-- Repository contribution guidelines
-- Issue templates for bugs and feature requests
-- Pull request template
-- LLM-readable project documentation in `llms.txt` and `llms-full.txt`
-- Integration notes for The OSINT Vault Toolkit
-
-## Source record fields
-
-The catalog uses the following fields:
-
-- `id`
-- `name`
-- `url`
-- `category`
-- `jurisdiction`
-- `description`
-- `status`
-
-## Notes
-
-This release provides the project structure and starter catalog. Source links and operational status should be checked before use because public websites, access requirements, and terms can change.
+The catalog is a directory of links. It does not guarantee that a site is online or that a record can be accessed without an account or other restrictions. Check the source website and its terms before using it.
 
 ## Links
 
 - Repository: https://github.com/theosintvault/osint-grid
-- Live tool: https://theosintvault.io/osint-grid
+- Live directory: https://theosintvault.io/osint-grid
