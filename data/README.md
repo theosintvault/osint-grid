@@ -1,9 +1,14 @@
-# Data catalog
+# Catalog data
 
-`sources.json` contains the OSINT Grid catalog.
+The catalog is stored in `sources.json`.
 
-The top-level object has exactly two properties: `federal`, an array of source objects, and `states`, an object keyed by state name. Each state value contains `abbrev` and `sources`. Each source object contains exactly `name` and `url`.
+The JSON object has two top-level keys:
 
-The catalog contains 3,694 entries, calculated from the arrays: 63 federal sources and 3,631 state and district sources.
+- `federal`: an array of source records.
+- `states`: an object keyed by state name. Each state contains an abbreviation and a `sources` array.
 
-Validate changes against `sources.schema.json` before committing.
+Each source record has a `name` and a `url`.
+
+The current file contains 3,694 entries: 63 federal and 3,631 state and district entries.
+
+Check the source URL before adding or changing a record. Validate the file against `sources.schema.json` before committing.
