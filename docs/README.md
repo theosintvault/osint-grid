@@ -1,26 +1,7 @@
-# Documentation
+# OSINT Grid documentation
 
-This directory contains project-level documentation for the OSINT Grid.
+The OSINT Grid is a catalog of public-record websites. The catalog is stored in `data/sources.json`; the Python script searches and exports that file.
 
-## Files
+See [overview.md](overview.md) for the catalog structure and CLI details. See the repository's [contribution guide](../CONTRIBUTING.md) before changing records.
 
-- `overview.md` - mission, categories, purpose, and roadmap
-
-## Overview
-
-The OSINT Grid is a structured index of verified public-records sources curated by The OSINT Vault. It is designed to help investigators, analysts, journalists, compliance teams, and digital-risk professionals locate relevant sources faster and maintain a consistent research baseline.
-
-## Planned development
-
-The project documentation identifies future work in the following areas:
-
-- API access
-- Automated source validation
-- Uptime monitoring
-- Expanded international coverage
-- Category-level analytics
-- CLI integration
-
-## Contribution expectations
-
-Documentation updates should be factual, concise, and aligned with the repository’s lawful research scope. Avoid unsupported claims about source availability, completeness, or legal access.
+The catalog is not a live availability monitor. A listed URL may move, require an account, or stop working. Check the source itself before relying on it.
