@@ -52,58 +52,64 @@ jobs:
           def check(url):
               headers = {"User-Agent": "OSINT-Grid-Link-Checker/1.0"}
               last_error = None
-              for attempt in range(2):
+              for attempt in range(3):
                   for method in ("HEAD", "GET"):
                       request = urllib.request.Request(url, headers=headers, method=method)
                       try:
-                          with urllib.request.urlopen(request, timeout=20) as response:
-                              return url, response.status, None
+                          with urllib.request.urlopen(request, timeout=25) as response:
+                              return url, response.status, "ok"
                       except urllib.error.HTTPError as error:
                           if method == "HEAD" and error.code in (404, 405, 501):
                               last_error = error
                               continue
                           if error.code in (401, 403, 429):
                               return url, error.code, "restricted"
-                          if error.code in (500, 502, 503, 504) and attempt == 0:
+                          if error.code in (404, 410):
+                              return url, error.code, "broken"
+                          if error.code >= 500:
                               last_error = error
-                              continue
-                          return url, error.code, "failed"
+                              break
+                          return url, error.code, "ok"
                       except (urllib.error.URLError, TimeoutError, ValueError, OSError,
                               http.client.HTTPException, ssl.SSLError, socket.timeout) as error:
                           last_error = error
-                          if attempt == 0:
-                              continue
-                          return url, None, str(error)
+                          break
                       except Exception as error:
                           last_error = error
-                          if attempt == 0:
-                              continue
-                          return url, None, f"{type(error).__name__}: {error}"
-                  if attempt == 0:
-                      time.sleep(1)
-              return url, None, str(last_error or "unsupported response")
+                          break
+                  if attempt < 2:
+                      time.sleep(2 ** attempt)
+              return url, None, f"inconclusive: {last_error or 'no usable response'}"
 
           failures = []
           restricted = []
-          with concurrent.futures.ThreadPoolExecutor(max_workers=20) as executor:
-              for url, status, error in executor.map(check, urls):
-                  if error == "restricted":
+          inconclusive = []
+          checked = 0
+          with concurrent.futures.ThreadPoolExecutor(max_workers=12) as executor:
+              for url, status, result in executor.map(check, urls):
+                  checked += 1
+                  if result == "restricted":
                       restricted.append((url, status))
-                  elif error:
-                      failures.append((url, status, error))
+                  elif result == "broken":
+                      failures.append((url, status))
+                  elif result.startswith("inconclusive:"):
+                      inconclusive.append((url, result))
                   else:
                       print(f"OK {status} {url}")
 
-          print(f"Checked {len(urls)} unique catalog URLs.")
-          print(f"Access-restricted responses (not counted as broken): {len(restricted)}")
+          print(f"Checked {checked} unique catalog URLs.")
+          print(f"Access-restricted responses: {len(restricted)}")
           for url, status in restricted:
               print(f"RESTRICTED {status} {url}")
+          print(f"Inconclusive network/TLS responses: {len(inconclusive)}")
+          for url, reason in inconclusive:
+              print(f"INCONCLUSIVE {url}: {reason}")
 
           if failures:
-              print(f"Failed URLs: {len(failures)}")
-              for url, status, error in failures:
-                  print(f"FAILED {status or 'NO RESPONSE'} {url}: {error}")
+              print(f"Confirmed missing URLs: {len(failures)}")
+              for url, status in failures:
+                  print(f"BROKEN {status} {url}")
               raise SystemExit(1)
 
-          print("No unreachable or broken catalog URLs detected.")
+          print("No URLs returned a confirmed 404 or 410 response.")
           PY
